@@ -1,0 +1,9 @@
+C:\Users\aaron\source\repos\PayrollApplicationDevelopment\PayrollApplicationDevelopment\bin\Debug\PayrollApplicationDevelopment.exe.config
+C:\Users\aaron\source\repos\PayrollApplicationDevelopment\PayrollApplicationDevelopment\bin\Debug\PayrollApplicationDevelopment.exe
+C:\Users\aaron\source\repos\PayrollApplicationDevelopment\PayrollApplicationDevelopment\bin\Debug\PayrollApplicationDevelopment.pdb
+C:\Users\aaron\source\repos\PayrollApplicationDevelopment\PayrollApplicationDevelopment\obj\Debug\PayrollApplicationDevelopment.csproj.AssemblyReference.cache
+C:\Users\aaron\source\repos\PayrollApplicationDevelopment\PayrollApplicationDevelopment\obj\Debug\PayrollApplicationDevelopment.Properties.Resources.resources
+C:\Users\aaron\source\repos\PayrollApplicationDevelopment\PayrollApplicationDevelopment\obj\Debug\PayrollApplicationDevelopment.csproj.GenerateResource.cache
+C:\Users\aaron\source\repos\PayrollApplicationDevelopment\PayrollApplicationDevelopment\obj\Debug\PayrollApplicationDevelopment.csproj.CoreCompileInputs.cache
+C:\Users\aaron\source\repos\PayrollApplicationDevelopment\PayrollApplicationDevelopment\obj\Debug\PayrollApplicationDevelopment.exe
+C:\Users\aaron\source\repos\PayrollApplicationDevelopment\PayrollApplicationDevelopment\obj\Debug\PayrollApplicationDevelopment.pdb
